@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Vivek Chaudhary - Software Development Engineer Portfolio Banner">
+  <defs>
+    <clipPath id="card-clip-dark">
+      <rect x="1" y="1" width="1198" height="298" rx="16" ry="16"/>
+    </clipPath>
+
+    <pattern id="dot-grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#30363d" fill-opacity="0.75"/>
+    </pattern>
+
+    <pattern id="blueprint-grid-dark" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#21262d" stroke-width="1" stroke-opacity="0.55"/>
+    </pattern>
+
+    <radialGradient id="glow-rose-dark" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-indigo-dark" cx="88%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accent-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="55%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+
+    <linearGradient id="sweep-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="edge-grad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <!-- Base canvas -->
+    <rect width="1200" height="300" fill="#0d1117"/>
+    <rect width="1200" height="300" fill="url(#blueprint-grid-dark)"/>
+    <rect width="1200" height="300" fill="url(#dot-grid-dark)"/>
+    <rect width="1200" height="300" fill="url(#glow-rose-dark)"/>
+    <rect width="1200" height="300" fill="url(#glow-indigo-dark)"/>
+
+    <!-- Subtle top hairline -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#accent-grad-dark)" opacity="0.85"/>
+
+    <!-- Minimalist Distributed Topology Accent (Right) -->
+    <g transform="translate(865, 86)" opacity="0.92">
+      <rect x="0" y="0" width="275" height="162" rx="12" fill="#161b22" fill-opacity="0.72" stroke="#30363d" stroke-width="1"/>
+      <!-- Graph edges -->
+      <line x1="48" y1="54" x2="136" y2="38" stroke="url(#edge-grad-dark)" stroke-width="1.4"/>
+      <line x1="48" y1="54" x2="112" y2="114" stroke="#30363d" stroke-width="1.4"/>
+      <line x1="136" y1="38" x2="224" y2="62" stroke="url(#edge-grad-dark)" stroke-width="1.4"/>
+      <line x1="136" y1="38" x2="112" y2="114" stroke="#30363d" stroke-width="1.4"/>
+      <line x1="112" y1="114" x2="206" y2="122" stroke="url(#edge-grad-dark)" stroke-width="1.4"/>
+      <line x1="224" y1="62" x2="206" y2="122" stroke="#30363d" stroke-width="1.4"/>
+
+      <!-- Animated signal pulse along edges -->
+      <line x1="48" y1="54" x2="136" y2="38" stroke="#f43f5e" stroke-width="2" stroke-dasharray="14 78" stroke-linecap="round">
+        <animate attributeName="stroke-dashoffset" values="92;0" dur="3.2s" repeatCount="indefinite"/>
+      </line>
+      <line x1="136" y1="38" x2="224" y2="62" stroke="#6366f1" stroke-width="2" stroke-dasharray="14 78" stroke-linecap="round">
+        <animate attributeName="stroke-dashoffset" values="92;0" dur="3.2s" begin="0.8s" repeatCount="indefinite"/>
+      </line>
+      <line x1="112" y1="114" x2="206" y2="122" stroke="#818cf8" stroke-width="2" stroke-dasharray="14 82" stroke-linecap="round">
+        <animate attributeName="stroke-dashoffset" values="96;0" dur="3.6s" begin="1.4s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Nodes -->
+      <circle cx="48" cy="54" r="6" fill="#0d1117" stroke="#f43f5e" stroke-width="2"/>
+      <circle cx="48" cy="54" r="2.2" fill="#f43f5e"/>
+
+      <circle cx="136" cy="38" r="7" fill="#0d1117" stroke="#a855f7" stroke-width="2">
+        <animate attributeName="r" values="6.5;8;6.5" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="136" cy="38" r="2.5" fill="#f0f6fc"/>
+
+      <circle cx="224" cy="62" r="6" fill="#0d1117" stroke="#6366f1" stroke-width="2"/>
+      <circle cx="224" cy="62" r="2.2" fill="#6366f1"/>
+
+      <circle cx="112" cy="114" r="5.5" fill="#0d1117" stroke="#8b949e" stroke-width="1.8"/>
+      <circle cx="206" cy="122" r="6" fill="#0d1117" stroke="#6366f1" stroke-width="2"/>
+      <circle cx="206" cy="122" r="2.2" fill="#818cf8"/>
+
+      <text x="18" y="146" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="0.8">SYS // RAG · LEDGER · CLOUD · ML</text>
+    </g>
+
+    <!-- Eyebrow Pill (Top Left) -->
+    <g transform="translate(62, 42)">
+      <rect x="0" y="0" width="318" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#f43f5e">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="29" y="18" fill="#c9d1d9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.9">NIT JAMSHEDPUR  ·  CSE '28  ·  8.64 CGPA</text>
+    </g>
+
+    <!-- Status Pill (Top Right) -->
+    <g transform="translate(928, 42)">
+      <rect x="0" y="0" width="212" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <circle cx="16" cy="14" r="3.8" fill="#6366f1">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="28" y="18" fill="#e2e8f0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.9">TARGET // SDE INTERNSHIPS</text>
+    </g>
+
+    <!-- Vertical Rose-to-Indigo Accent Rule -->
+    <rect x="62" y="102" width="4" height="104" rx="2" fill="url(#accent-grad-dark)"/>
+
+    <!-- Hero Name -->
+    <text x="82" y="148" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="3.5">VIVEK CHAUDHARY</text>
+
+    <!-- Animated Gradient Underline Bar -->
+    <rect x="82" y="164" width="240" height="3" rx="1.5" fill="url(#accent-grad-dark)"/>
+    <rect x="82" y="164" width="70" height="3" rx="1.5" fill="url(#sweep-grad-dark)">
+      <animate attributeName="x" values="82;252;82" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Subtitle -->
+    <text x="82" y="198" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500" letter-spacing="0.3">CS @ NIT Jamshedpur  •  Distributed Systems &amp; Full-Stack  •  C++ CP  •  AI &amp; ML/DL</text>
+
+    <!-- Bottom Minimal Focus Chips -->
+    <g transform="translate(62, 232)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="500">
+      <rect x="0" y="0" width="112" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="56" y="17" text-anchor="middle" fill="#c9d1d9">C++ &amp; DSA</text>
+
+      <rect x="122" y="0" width="152" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="198" y="17" text-anchor="middle" fill="#c9d1d9">Distributed Backend</text>
+
+      <rect x="284" y="0" width="132" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="350" y="17" text-anchor="middle" fill="#c9d1d9">Serverless AWS</text>
+
+      <rect x="426" y="0" width="142" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="497" y="17" text-anchor="middle" fill="#c9d1d9">AI / RAG Services</text>
+
+      <rect x="578" y="0" width="112" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="634" y="17" text-anchor="middle" fill="#c9d1d9">ML / DL &amp; CV</text>
+    </g>
+  </g>
+
+  <!-- Card Outer Border -->
+  <rect x="1" y="1" width="1198" height="298" rx="16" ry="16" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>
